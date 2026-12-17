@@ -1,5 +1,20 @@
 # Super Mario Kart JS
 
+<p align="center"><img src="docs/media/banner.svg" alt="Super Mario Kart JS — Browser reimplementation" width="100%"></p>
+
+<p align="center"><strong>An unofficial JavaScript reimplementation inspired by the upstream C++ recreation.</strong></p>
+<p align="center">
+  <a href="https://github.com/Zaxaerith/super-mario-kart-js/releases/latest"><img alt="Published release" src="https://img.shields.io/github/v/release/Zaxaerith/super-mario-kart-js?style=flat-square"></a>
+  <a href="LICENSE"><img alt="Code license: GPL v3" src="https://img.shields.io/badge/code%20license-GPL%20v3-506779?style=flat-square"></a>
+  <img alt="JavaScript" src="https://img.shields.io/badge/language-JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=black">
+  <img alt="Browser / Canvas" src="https://img.shields.io/badge/platform-Browser%20%2F%20Canvas-287ca3?style=flat-square">
+  <img alt="Build step: none" src="https://img.shields.io/badge/build-none-40844f?style=flat-square">
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/super-mario-kart-js/releases/latest"><strong>Download</strong></a> · <a href="#play">How to play</a> · <a href="THIRD_PARTY_NOTICES.md">Upstream &amp; asset notices</a> · <a href="https://github.com/Zaxaerith/super-mario-kart-js/issues">Report an issue</a></p>
+<p align="center">20 Grand Prix tracks · 4 Battle courses · 8 drivers · Offline browser play</p>
+
+---
+
 An unofficial, browser-based JavaScript reimplementation inspired by
 [vmbatlle/super-mario-kart](https://github.com/vmbatlle/super-mario-kart), the GPL-3.0 C++ recreation by
 Diego Royo, Víctor Martínez (`vmbatlle`), and Javier Giménez.
